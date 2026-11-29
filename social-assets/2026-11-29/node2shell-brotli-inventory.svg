@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Inventory the decoder, not just the runtime</title>
+  <desc id="d">CVE-2026-111497 affects the upstream Brotli decoder used across ecosystems.. SOURCE: NVD · NODE.JS · DATADOG SECURITY LABS · 27 NOV CERT STATUS UPDATE.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">Inventory the decoder, not just the runtime</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">CVE-2026-111497 affects the upstream Brotli decoder used across ecosystems.</text>
+  <rect x="72" y="245" width="330" height="150" rx="18" fill="#FFF7ED" stroke="#F2C078" stroke-width="2"/><text x="94" y="285" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">GOOGLE BROTLI</text><text x="94" y="320" font-family="Arial, sans-serif" font-size="18" fill="#475569">Affected decoder versions 1.0.3–1.2.0.</text><path d="M402 320 H465" stroke="#2456A6" stroke-width="4"/><path d="M452 307 L465 320 L452 333" stroke="#2456A6" stroke-width="4" fill="none"/><rect x="485" y="220" width="643" height="195" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="507" y="260" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">RUNTIME / PACKAGE COPIES</text><text x="507" y="295" font-family="Arial, sans-serif" font-size="18" fill="#475569">Node.js · Python · Bun · .NET\nJava brotli4j · Envoy / Istio</text><text x="72" y="465" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#B45309">CVE-2026-111497 · CISA KEV</text><text x="72" y="510" font-family="Arial, sans-serif" font-size="21" fill="#475569">Check transitive and bundled copies; rebuild affected images.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SOURCE: NVD · NODE.JS · DATADOG SECURITY LABS · 27 NOV CERT STATUS UPDATE.</text>
+</svg>
