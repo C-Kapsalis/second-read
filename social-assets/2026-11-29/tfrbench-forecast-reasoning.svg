@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">A forecast needs a reasoned trail</title>
+  <desc id="d">TFRBench evaluates reasoning alongside numerical forecasting accuracy.. SOURCE: TFRBENCH · PMLR 306 · Reasoning evaluation does not replace numerical accuracy.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">A forecast needs a reasoned trail</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">TFRBench evaluates reasoning alongside numerical forecasting accuracy.</text>
+  <rect x="72" y="255" width="280" height="150" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="94" y="295" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">FORECAST</text><text x="94" y="330" font-family="Arial, sans-serif" font-size="18" fill="#475569">Predicted value / error.</text><path d="M352 330 H420" stroke="#2456A6" stroke-width="4"/><path d="M407 317 L420 330 L407 343" stroke="#2456A6" stroke-width="4" fill="none"/><rect x="440" y="235" width="688" height="190" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="462" y="275" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">REASONING TO CHECK</text><text x="462" y="310" font-family="Arial, sans-serif" font-size="18" fill="#475569">Cross-channel dependencies\nTrends\nExternal events</text><text x="72" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2456A6">10 datasets · 5 domains · ICML 2026</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SOURCE: TFRBENCH · PMLR 306 · Reasoning evaluation does not replace numerical accuracy.</text>
+</svg>
