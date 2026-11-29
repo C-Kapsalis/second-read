@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">A claim needs evidence, not polish</title>
+  <desc id="d">Editorial assistance should preserve the evidence gap instead of strengthening the wording.. PRODUCT DESIGN INTENT · Claims are flagged for verification; evidence is not invented.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">A claim needs evidence, not polish</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">Editorial assistance should preserve the evidence gap instead of strengthening the wording.</text>
+  <rect x="72" y="260" width="300" height="145" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="94" y="300" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">CLAIM IN DRAFT</text><text x="94" y="335" font-family="Arial, sans-serif" font-size="18" fill="#475569">A statement needs a source.</text><path d="M390 332 H445" stroke="#2456A6" stroke-width="4" fill="none"/><path d="M432 319 L445 332 L432 345" stroke="#2456A6" stroke-width="4" fill="none"/><rect x="465" y="260" width="300" height="145" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="487" y="300" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">FLAG FOR REVIEW</text><text x="487" y="335" font-family="Arial, sans-serif" font-size="18" fill="#475569">Show what still needs proof.</text><path d="M783 332 H838" stroke="#2456A6" stroke-width="4" fill="none"/><path d="M825 319 L838 332 L825 345" stroke="#2456A6" stroke-width="4" fill="none"/><rect x="858" y="260" width="270" height="145" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="880" y="300" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">WRITER DECIDES</text><text x="880" y="335" font-family="Arial, sans-serif" font-size="18" fill="#475569">Supply, qualify or remove.</text><text x="72" y="485" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#2456A6">The missing source stays missing.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">PRODUCT DESIGN INTENT · Claims are flagged for verification; evidence is not invented.</text>
+</svg>
