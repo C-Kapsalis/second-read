@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Four document types, four reader jobs</title>
+  <desc id="d">A documentation review should follow the task the page serves.. SECOND READ DOCUMENTATION PATHWAY · Distinct checks for distinct information types.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">Four document types, four reader jobs</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">A documentation review should follow the task the page serves.</text>
+  <rect x="72" y="250" width="245" height="190" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="94" y="290" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">TUTORIAL</text><text x="94" y="325" font-family="Arial, sans-serif" font-size="18" fill="#475569">Learn by doing.</text><rect x="337" y="250" width="245" height="190" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="359" y="290" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">HOW-TO</text><text x="359" y="325" font-family="Arial, sans-serif" font-size="18" fill="#475569">Complete a task.</text><rect x="602" y="250" width="245" height="190" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="624" y="290" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">REFERENCE</text><text x="624" y="325" font-family="Arial, sans-serif" font-size="18" fill="#475569">Look up details.</text><rect x="867" y="250" width="261" height="190" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="889" y="290" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">EXPLANATION</text><text x="889" y="325" font-family="Arial, sans-serif" font-size="18" fill="#475569">Understand why.</text><text x="72" y="500" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#2456A6">Review the reader's job, not just the sentence.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SECOND READ DOCUMENTATION PATHWAY · Distinct checks for distinct information types.</text>
+</svg>
