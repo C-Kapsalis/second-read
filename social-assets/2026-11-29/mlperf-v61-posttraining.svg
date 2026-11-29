@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Training benchmarks add post-training</title>
+  <desc id="d">MLPerf Training v6.1 adds two workloads to the full-system suite.. SOURCE: MLCOMMONS · 16 NOV 2026 · Reported suite results, not a universal agent-quality score.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">Training benchmarks add post-training</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">MLPerf Training v6.1 adds two workloads to the full-system suite.</text>
+  <rect x="72" y="248" width="320" height="160" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="94" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">QWEN3.5-397B</text><text x="94" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">GRPO post-training\nSoftware-engineering tasks; tool-calling.</text><rect x="430" y="248" width="320" height="160" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="452" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">DLRMv4-HSTU</text><text x="452" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Generative recommender\nYambda dataset.</text><rect x="788" y="248" width="340" height="160" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="810" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">V6.1 ROUND</text><text x="810" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">153 systems\n250 test results.</text><text x="72" y="500" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#2456A6">A workload measures one slice of the training stack.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SOURCE: MLCOMMONS · 16 NOV 2026 · Reported suite results, not a universal agent-quality score.</text>
+</svg>
