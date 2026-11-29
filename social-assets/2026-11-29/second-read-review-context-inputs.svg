@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">The brief belongs in the review record</title>
+<desc id="d">Second Read's example review record stores author intent, target audience and constraints as separate context entries beside the draft.</desc>
+<rect width="1200" height="675" fill="#F7F8FA"/><rect width="14" height="675" fill="#2456A6"/>
+<text x="72" y="66" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+<text x="72" y="135" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#10213A">The brief belongs in the review record</text>
+<text x="72" y="178" font-family="Arial,sans-serif" font-size="22" fill="#475569">The draft is not the whole specification.</text>
+<rect x="72" y="235" width="310" height="110" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/>
+<text x="102" y="278" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#2456A6">AUTHOR INTENT</text>
+<text x="102" y="315" font-family="Arial,sans-serif" font-size="19" fill="#475569">What the piece should do</text>
+<rect x="72" y="375" width="310" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="102" y="418" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#10213A">TARGET AUDIENCE</text>
+<text x="102" y="455" font-family="Arial,sans-serif" font-size="19" fill="#475569">Who needs to understand it</text>
+<rect x="72" y="515" width="310" height="70" rx="18" fill="#FFF7ED" stroke="#F2C078" stroke-width="2"/>
+<text x="102" y="558" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#B45309">CONSTRAINTS</text>
+<path d="M382 290 C465 290 465 360 555 360 M382 430 H555 M382 550 C465 550 465 430 555 430" stroke="#2456A6" stroke-width="3" fill="none"/>
+<rect x="555" y="300" width="573" height="190" rx="22" fill="#FFFFFF" stroke="#9DB8E6" stroke-width="3"/>
+<text x="600" y="355" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#2456A6">REVIEW THE DRAFT</text>
+<text x="600" y="405" font-family="Arial,sans-serif" font-size="22" fill="#10213A">Compare the text with the stated assignment.</text>
+<text x="600" y="447" font-family="Arial,sans-serif" font-size="19" fill="#475569">Do not infer missing intent from style alone.</text>
+<line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+<text x="72" y="648" font-family="Arial,sans-serif" font-size="17" fill="#64748B">SECOND READ · assets/review.example.json · Context is explicit, not implied.</text>
+</svg>
