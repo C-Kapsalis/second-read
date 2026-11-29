@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Benchmark disclosure varies</title>
+  <desc id="d">A launch-day audit counted scores in posts and supporting documents.. SOURCE: FRONTIER LOG AUDIT · Counts cover launch-day documents, not only announcement posts.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">Benchmark disclosure varies</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">A launch-day audit counted scores in posts and supporting documents.</text>
+  <text x="72" y="250" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#64748B">19 MODEL LAUNCHES AUDITED</text><rect x="72" y="285" width="440" height="150" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="105" y="345" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#2456A6">70</text><text x="105" y="390" font-family="Arial, sans-serif" font-size="22" fill="#10213A">Inkling 2 Small</text><rect x="548" y="285" width="580" height="150" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="585" y="345" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#B45309">0</text><text x="585" y="390" font-family="Arial, sans-serif" font-size="22" fill="#10213A">GLM-5.4</text><text x="72" y="500" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#2456A6">Disclosure count, not a model-quality ranking.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SOURCE: FRONTIER LOG AUDIT · Counts cover launch-day documents, not only announcement posts.</text>
+</svg>
