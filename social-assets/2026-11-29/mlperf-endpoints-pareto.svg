@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
-<title id="t">Serving has a frontier, not one peak</title><desc id="d">MLPerf Endpoints measures the trade-off between total throughput and per-user speed.. SOURCE: MLCOMMONS RESULTS · Conceptual illustration, not measured vendor data.</desc>
+<title id="t">Serving has a frontier, not one peak</title><desc id="d">MLPerf Endpoints measures the trade-off between total throughput and per-user interactivity.. SOURCE: MLCOMMONS RESULTS · Conceptual illustration, not measured vendor data.</desc>
 <rect width="1200" height="675" fill="#F7F8FA"/><rect width="14" height="675" fill="#2456A6"/>
 <text x="72" y="66" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
 <text x="72" y="135" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#10213A">Serving has a frontier, not one peak</text>
