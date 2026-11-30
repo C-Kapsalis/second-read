@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">One text can reveal an author</title>
+  <desc id="desc">An arXiv preprint reports that Claude Fable 5.2 identified reviewers in 55 percent of 15,000 anonymous ICML 2020 reviews and usernames behind 69 percent of comments by highly active Redditors. The authors report that accuracy tracks pretraining familiarity.</desc>
+  <rect width="1200" height="675" fill="#f4f2ec"/>
+  <rect x="64" y="54" width="1072" height="567" rx="26" fill="#fffefa" stroke="#d8d5cb" stroke-width="2"/>
+  <text x="100" y="106" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="2.5" fill="#55708a">RESEARCH NOTE  /  ARXIV PREPRINT  /  23 NOV 2026</text>
+  <text x="100" y="174" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#172a3a">ONE TEXT. AN AUTHOR?</text>
+  <text x="100" y="215" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#4b5964">A zero-shot prompt may reveal more than a writer expects.</text>
+  <rect x="100" y="255" width="480" height="208" rx="18" fill="#eaf0f5"/>
+  <rect x="620" y="255" width="480" height="208" rx="18" fill="#f2eee4"/>
+  <text x="132" y="344" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" fill="#244f73">55%</text>
+  <text x="132" y="386" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172a3a">REVIEWERS IDENTIFIED</text>
+  <text x="132" y="418" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#43515c">15,000 anonymous ICML 2020 reviews</text>
+  <text x="652" y="344" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" fill="#8a5a24">69%</text>
+  <text x="652" y="386" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172a3a">USERNAMES IDENTIFIED</text>
+  <text x="652" y="418" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#43515c">Comments by Redditors with &gt;500 posts/year</text>
+  <text x="100" y="506" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172a3a">ONE TEXT</text>
+  <circle cx="235" cy="499" r="4" fill="#8a9aa6"/>
+  <text x="258" y="506" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#344653">NO WEB</text>
+  <circle cx="376" cy="499" r="4" fill="#8a9aa6"/>
+  <text x="399" y="506" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#344653">NO CANDIDATE LIST</text>
+  <circle cx="631" cy="499" r="4" fill="#8a9aa6"/>
+  <text x="654" y="506" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#344653">NO WRITING SAMPLES</text>
+  <line x1="100" y1="538" x2="1100" y2="538" stroke="#dedbd2" stroke-width="2"/>
+  <text x="100" y="574" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#4b5964">Accuracy tracked pretraining familiarity. These are study results, not a universal anonymity test.</text>
+</svg>
