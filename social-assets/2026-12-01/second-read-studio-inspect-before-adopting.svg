@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Inspect the review before adopting it</title>
+<desc id="desc">An editorial workflow: inspect a sample passage, see an anchored suggestion and its rationale, then decide whether to accept it.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="145" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172B3A">Inspect the review before adopting it</text>
+<text x="112" y="195" font-family="Arial, sans-serif" font-size="25" fill="#53616B">A writer should be able to see what the second reader is doing.</text>
+<g>
+<rect x="112" y="272" width="272" height="198" rx="18" fill="#EEF2F2" stroke="#B9C9C8" stroke-width="2"/>
+<text x="144" y="324" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#24565B">01 / SAMPLE</text>
+<text x="144" y="373" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">Read the</text>
+<text x="144" y="411" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">passage</text>
+<rect x="144" y="438" width="174" height="8" rx="4" fill="#A9BCBA"/>
+</g>
+<path d="M398 370 H448" stroke="#8A9B9D" stroke-width="5" stroke-linecap="round"/>
+<path d="M435 356 L450 370 L435 384" fill="none" stroke="#8A9B9D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<rect x="464" y="272" width="272" height="198" rx="18" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="496" y="324" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#94602D">02 / EXPLAIN</text>
+<text x="496" y="373" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">See the edit</text>
+<text x="496" y="411" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">and its reason</text>
+<rect x="496" y="438" width="174" height="8" rx="4" fill="#D9BE93"/>
+</g>
+<path d="M750 370 H800" stroke="#8A9B9D" stroke-width="5" stroke-linecap="round"/>
+<path d="M787 356 L802 370 L787 384" fill="none" stroke="#8A9B9D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<rect x="816" y="272" width="272" height="198" rx="18" fill="#EAF1E9" stroke="#B5C9B2" stroke-width="2"/>
+<text x="848" y="324" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#426B45">03 / DECIDE</text>
+<text x="848" y="373" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">Accept, reject</text>
+<text x="848" y="411" font-family="Arial, sans-serif" font-size="28" fill="#172B3A">or leave it</text>
+<rect x="848" y="438" width="174" height="8" rx="4" fill="#B5C9B2"/>
+</g>
+<text x="112" y="548" font-family="Arial, sans-serif" font-size="22" fill="#53616B">Interactive sample review available · Free cloud beta by application</text>
+<text x="112" y="584" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#24565B">SECOND READ STUDIO</text>
+</rect>
+</svg>
