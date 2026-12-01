@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">A 14-day brake on model self-improvement</title>
+<desc id="desc">Anthropic says it will not use a newly trained frontier model for capabilities research on successors during the first 14 days. Safety work is exempt. Dario Amodei proposes 60 to 90 days in law.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="140" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#172B3A">A 14-day brake on model self-improvement</text>
+<text x="112" y="188" font-family="Arial, sans-serif" font-size="24" fill="#53616B">Anthropic's voluntary experiment · announced 30 November 2026</text>
+<rect x="112" y="246" width="440" height="168" rx="18" fill="#EAF1F5" stroke="#B9C9D8" stroke-width="2"/>
+<text x="152" y="304" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#315B7A">14 days</text>
+<text x="152" y="353" font-family="Arial, sans-serif" font-size="24" fill="#172B3A">No capabilities research on successors</text>
+<text x="152" y="389" font-family="Arial, sans-serif" font-size="22" fill="#53616B">Safety, alignment and security work exempt</text>
+<rect x="604" y="246" width="484" height="168" rx="18" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="644" y="304" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#94602D">60–90 days</text>
+<text x="644" y="353" font-family="Arial, sans-serif" font-size="24" fill="#172B3A">Amodei's proposed legal waiting period</text>
+<text x="644" y="389" font-family="Arial, sans-serif" font-size="22" fill="#53616B">A proposal, not current law</text>
+<rect x="112" y="452" width="976" height="62" rx="12" fill="#EEF2F2"/>
+<text x="600" y="492" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#24565B">Company-stated experiment · not an industry rule</text>
+<text x="112" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#24565B">SOURCE: DARIO AMODEI · WE MUST PACE THE FRONTIER, PART 2</text>
+</rect>
+</svg>
