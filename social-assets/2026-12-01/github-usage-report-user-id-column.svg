@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">A new user ID column shifts GitHub usage exports</title>
+<desc id="desc">From 1 December 2026, affected GitHub detailed usage, AI usage and premium request reports add user_id beside username, shifting later columns. Scripts should map fields by header rather than fixed column position. The summarized report is unchanged.</desc>
+<rect width="1200" height="675" fill="#F5F2EB"/>
+<rect x="64" y="58" width="1072" height="559" rx="26" fill="#FFFEFB" stroke="#D8D1C4" stroke-width="2"/>
+<text x="104" y="116" fill="#53616B" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">DATA ENGINEERING · EFFECTIVE 1 DECEMBER 2026</text>
+<text x="104" y="184" fill="#17232B" font-family="Arial,sans-serif" font-size="48" font-weight="700">A new column shifts the export</text>
+<text x="104" y="226" fill="#53616B" font-family="Arial,sans-serif" font-size="25">GitHub usage reports · affected exports</text>
+<text x="104" y="292" fill="#53616B" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2">BEFORE</text>
+<g font-family="Arial,sans-serif" font-size="23" font-weight="700">
+<rect x="104" y="312" width="204" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="316" y="312" width="204" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="528" y="312" width="204" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="740" y="312" width="204" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<text x="206" y="351" text-anchor="middle" fill="#273640">username</text>
+<text x="418" y="351" text-anchor="middle" fill="#273640">product</text>
+<text x="630" y="351" text-anchor="middle" fill="#273640">quantity</text>
+<text x="842" y="351" text-anchor="middle" fill="#273640">amount</text>
+</g>
+<path d="M600 395 V425" stroke="#9A6A3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M588 415 L600 429 L612 415" fill="none" stroke="#9A6A3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="472" fill="#53616B" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2">FROM 1 DECEMBER</text>
+<g font-family="Arial,sans-serif" font-size="23" font-weight="700">
+<rect x="104" y="492" width="184" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="296" y="492" width="184" height="62" rx="9" fill="#F6E8D8" stroke="#D8B58D" stroke-width="2"/>
+<rect x="488" y="492" width="184" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="680" y="492" width="184" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<rect x="872" y="492" width="184" height="62" rx="9" fill="#E8EDF1" stroke="#C7D0D6"/>
+<text x="196" y="531" text-anchor="middle" fill="#273640">username</text>
+<text x="388" y="531" text-anchor="middle" fill="#7B4A22">user_id</text>
+<text x="580" y="531" text-anchor="middle" fill="#273640">product</text>
+<text x="772" y="531" text-anchor="middle" fill="#273640">quantity</text>
+<text x="964" y="531" text-anchor="middle" fill="#273640">amount</text>
+</g>
+<text x="104" y="590" fill="#53616B" font-family="Arial,sans-serif" font-size="18">Read by header, not position · detailed, AI and premium-request reports; summary unchanged</text>
+</svg>
