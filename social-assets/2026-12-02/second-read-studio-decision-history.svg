@@ -1,0 +1,48 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Keep the decision with the draft</title><desc id="svgdesc">A useful edit history records more than the final wording.</desc>
+<defs>
+  <style>
+    text{font-family:Inter,Arial,sans-serif}
+    .k{font-size:17px;font-weight:700;letter-spacing:3px;fill:#78C9F2}
+    .h{font-size:39px;font-weight:700;fill:#F0F5FA}
+    .s{font-size:21px;fill:#AEBCCD}
+    .panel{fill:#121F30;stroke:#304257;stroke-width:2}
+    .panel2{fill:#17283B;stroke:#3A526B;stroke-width:2}
+    .head{font-size:25px;font-weight:700;fill:#F0F5FA}
+    .body{font-size:20px;fill:#D8E3EE}
+    .small{font-size:17px;fill:#AEBCCD}
+    .blue{fill:#78C9F2}
+    .green{fill:#9BE2C1}
+    .amber{fill:#F5C76A}
+    .red{fill:#F18A8A}
+    .muted{fill:#8294A9}
+    .stroke{stroke:#587087;stroke-width:3;fill:none}
+    .dash{stroke:#F5C76A;stroke-width:3;stroke-dasharray:8 8;fill:none}
+  </style>
+</defs>
+<rect width="1200" height="675" fill="#0B1421"/>
+<circle cx="1100" cy="72" r="180" fill="#10243A" opacity=".55"/>
+<text x="64" y="58" class="k">FIELD NOTE / 02 DEC 2026</text>
+<text x="64" y="116" class="h">Keep the decision with the draft</text>
+<text x="64" y="153" class="s">A useful edit history records more than the final wording.</text>
+
+ <rect x="64" y="220" width="290" height="260" rx="18" class="panel"/>
+ <text x="92" y="262" class="k">01 / DRAFT</text><text x="92" y="310" class="head">Original text</text>
+ <text x="92" y="355" class="body">The writer's paragraph</text><text x="92" y="392" class="small">Version 01</text>
+ <path d="M354 350 H414" class="stroke"/><path d="M399 337 L414 350 L399 363" class="stroke"/>
+ <rect x="430" y="220" width="340" height="260" rx="18" class="panel2"/>
+ <text x="458" y="262" class="k">02 / DECISIONS</text>
+ <rect x="458" y="288" width="284" height="66" rx="12" fill="#17382F" stroke="#4E9A79" stroke-width="2"/>
+ <text x="480" y="328" class="head green">Accept</text><text x="590" y="328" class="body">clarity edit</text>
+ <rect x="458" y="374" width="284" height="66" rx="12" fill="#3A2C1D" stroke="#B88A42" stroke-width="2"/>
+ <text x="480" y="414" class="head amber">Reject</text><text x="590" y="414" class="body">tone rewrite</text>
+ <path d="M770 350 H830" class="stroke"/><path d="M815 337 L830 350 L815 363" class="stroke"/>
+ <rect x="846" y="220" width="290" height="260" rx="18" class="panel"/>
+ <text x="874" y="262" class="k">03 / VERSION</text><text x="874" y="310" class="head">Revised text</text>
+ <text x="874" y="355" class="body">Writer retains control</text><text x="874" y="392" class="small">Version 02</text>
+ <text x="64" y="548" class="body">The record helps the writer revisit why a passage changed.</text>
+ 
+<line x1="64" y1="615" x2="1136" y2="615" stroke="#304257" stroke-width="2"/>
+<text x="64" y="649" class="small">SECOND READ STUDIO · PRODUCT DESCRIPTION</text>
+</svg>
