@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">AI Act Article 5: scope matters</title><desc id="svgdesc">New prohibitions apply from 2 December 2026.</desc>
+<defs>
+  <style>
+    text{font-family:Inter,Arial,sans-serif}
+    .k{font-size:17px;font-weight:700;letter-spacing:3px;fill:#78C9F2}
+    .h{font-size:39px;font-weight:700;fill:#F0F5FA}
+    .s{font-size:21px;fill:#AEBCCD}
+    .panel{fill:#121F30;stroke:#304257;stroke-width:2}
+    .panel2{fill:#17283B;stroke:#3A526B;stroke-width:2}
+    .head{font-size:25px;font-weight:700;fill:#F0F5FA}
+    .body{font-size:20px;fill:#D8E3EE}
+    .small{font-size:17px;fill:#AEBCCD}
+    .blue{fill:#78C9F2}
+    .green{fill:#9BE2C1}
+    .amber{fill:#F5C76A}
+    .red{fill:#F18A8A}
+    .muted{fill:#8294A9}
+    .stroke{stroke:#587087;stroke-width:3;fill:none}
+    .dash{stroke:#F5C76A;stroke-width:3;stroke-dasharray:8 8;fill:none}
+  </style>
+</defs>
+<rect width="1200" height="675" fill="#0B1421"/>
+<circle cx="1100" cy="72" r="180" fill="#10243A" opacity=".55"/>
+<text x="64" y="58" class="k">FIELD NOTE / 02 DEC 2026</text>
+<text x="64" y="116" class="h">AI Act Article 5: scope matters</text>
+<text x="64" y="153" class="s">New prohibitions apply from 2 December 2026.</text>
+
+ <rect x="64" y="220" width="510" height="282" rx="18" class="panel"/>
+ <text x="96" y="264" class="k">PROVIDER</text><text x="96" y="310" class="head">Placing on market</text>
+ <text x="96" y="355" class="body">Intended purpose</text>
+ <text x="96" y="391" class="body">OR reasonably foreseeable</text>
+ <text x="96" y="427" class="body">and reproducible output</text>
+ <text x="96" y="463" class="small">without adequate safeguards</text>
+ <rect x="626" y="220" width="510" height="282" rx="18" class="panel"/>
+ <text x="658" y="264" class="k">DEPLOYER</text><text x="658" y="310" class="head">Use of a system</text>
+ <text x="658" y="355" class="body">Only where the system is</text>
+ <text x="658" y="391" class="body">used for the purpose of</text>
+ <text x="658" y="427" class="body">generating or manipulating</text>
+ <text x="658" y="463" class="small">the prohibited material</text>
+ <text x="64" y="552" class="body">Targets: non-consensual realistic intimate depictions and CSAM.</text>
+ <text x="64" y="584" class="small">Not a blanket ban on general image generation.</text>
+ 
+<line x1="64" y1="615" x2="1136" y2="615" stroke="#304257" stroke-width="2"/>
+<text x="64" y="649" class="small">REGULATION (EU) 2026/1744 · ARTICLE 5</text>
+</svg>
