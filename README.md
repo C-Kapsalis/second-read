@@ -111,14 +111,7 @@ obligatory universal folder template**.
 
 ### Claude Code
 
-```
-/plugin marketplace add C-Kapsalis/second-read
-```
-```
-/plugin install second-read@second-read
-```
-
-Then share a draft: "Give this a second read before I publish it."
+Just point it to this README.md.
 
 ### Claude (web and Desktop) and ChatGPT
 
