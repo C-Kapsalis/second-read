@@ -30,6 +30,18 @@ Use this pathway when the author is making a complex idea intelligible, engaging
 **Leave — deliberate open ending**
 - An essay closes with a clear unanswered ethical question. Do not add a generic “in conclusion” paragraph to manufacture certainty.
 
+## Technical blog posts and thought leadership
+
+For a product or engineering blog post, check the draft against what makes such a post worth reading:
+
+- The title and introduction tell the reader why they should care. The introduction says what the post will argue and opens without filler such as "In today's...". Authors often write it last.
+- The post offers something the reader couldn't get elsewhere: the author's first-hand expertise, data or experience. If nothing in the draft is specific to the author, say so, because polishing won't fix it.
+- Thought leadership takes a stance, backs it with first-hand evidence and does not promote. A post that turns into a sales pitch should lead with the reader's problem or use case instead. A new feature is better shown through a demo, case study or tutorial, and claims about a product need data or a comparison.
+- The body gives one section to each idea and one paragraph to each point, connected into a single narrative.
+- The conclusion restates the main points and ends with a call to action.
+- A story needs a conflict: a challenge with stakes (why it matters, why now, what happens otherwise) and a beginning, middle and end.
+- A post published under a person's name can carry their personality. A dry draft may gain from the author's own experience or a conversational line. Keep it professional, and follow the organization's brand voice when one is supplied.
+
 ## Exact edit format
 
 Anchor the offending sentence; identify the reader's knowledge at that point; propose an exact replacement, deletion or section move. If another section already contains the missing explanation, prefer **reordering** to generating more text. Ask an inline self-question only when it could change that proposal.

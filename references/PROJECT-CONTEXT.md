@@ -25,7 +25,7 @@ Company sites are authoritative for **company messaging**, not for independent s
 
 ## Applying project rules
 
-Read [AUTHOR-RULESETS](AUTHOR-RULESETS.md) when provided. Respect user/project voice and campaign briefs within documented scope. For **all documentation**, [DOCUMENTATION](DOCUMENTATION.md) uses Canonical as the only house *writing style*; use the actual product for factual validation. For other content, apply its own supplied house style when authorized.
+Read [AUTHOR-RULESETS](AUTHOR-RULESETS.md) when provided. Respect user/project voice and campaign briefs within documented scope. For **all documentation**, [DOCUMENTATION](DOCUMENTATION.md) applies the project's own documentation style guide when one exists and built-in defaults otherwise; use the actual product for factual validation. For other content, apply its own supplied house style when authorized.
 
 **Example:** a message offers a six-month free trial, but approved project terms specify six weeks. Suggest the exact factual correction. A hypothetical nurse scenario offered in an opinion column remains a hypothetical, not a claim about real incident frequency.
 

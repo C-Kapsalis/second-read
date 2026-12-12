@@ -11,12 +11,13 @@ Select by the publication's **actual job**, project affiliation and reader, not 
 | Fiction / memoir / narrative | [FICTION-AND-NARRATIVE](FICTION-AND-NARRATIVE.md) |
 | Brand expression / marketing copy / social message | [COPY-AND-BRANDING](COPY-AND-BRANDING.md) |
 | Newsletter / promotional / onboarding / personal outreach email | [EMAIL-MARKETING](EMAIL-MARKETING.md) |
+| Technical or engineering blog post / thought leadership | [ESSAYS-AND-EXPLANATIONS](ESSAYS-AND-EXPLANATIONS.md) (technical blog posts section); add [SEO-CONTENT](SEO-CONTENT.md) when search-discoverable |
 | Search-discoverable blog / article | [SEO-CONTENT](SEO-CONTENT.md) plus essay or journalism as appropriate |
 | Conversion landing page | [LANDING-PAGES](LANDING-PAGES.md) |
 | Paid text advertising | [AD-COPY](AD-COPY.md) |
 | Press release / journalist pitch / statement / media Q&A / crisis communication | [PR-AND-MEDIA-RELATIONS](PR-AND-MEDIA-RELATIONS.md) **not default ad-copy rules** |
 | Independently reported news / analysis / investigation | [JOURNALISM](JOURNALISM.md); [DATA-STORYTELLING](DATA-STORYTELLING.md) only if data complexity merits a visual suggestion |
-| Any technical documentation, README, tutorial, how-to, explanation or API reference | [DOCUMENTATION](DOCUMENTATION.md) — **Canonical's documentation style is the sole house writing style for this pathway**; [PRODUCT-VERIFICATION](PRODUCT-VERIFICATION.md) for checkable product behavior |
+| Any technical documentation, README, home page, tutorial, how-to, explanation, reference, glossary, contributing guide, pull request template or release notes | [DOCUMENTATION](DOCUMENTATION.md), which uses the project's own documentation style guide first and built-in defaults otherwise; [DOCUMENTATION-ARTIFACTS](DOCUMENTATION-ARTIFACTS.md) when the edit depends on that artifact's structure; [PRODUCT-VERIFICATION](PRODUCT-VERIFICATION.md) for checkable product behavior |
 | Formulaic/generic language weakens the actual text | [ANTI-FORMULAIC-PROSE](ANTI-FORMULAIC-PROSE.md), irrespective of whether AI authored it |
 
 A document may justify multiple branches, e.g. a product launch article may require positioning, SEO and factual product evidence; a press release is **PR**, even if its sponsor is commercial. An opinion piece is not automatically independently reported journalism. The Oxford University house style is not a universal news style. Use the author's own documented non-documentation house rules when in scope.
