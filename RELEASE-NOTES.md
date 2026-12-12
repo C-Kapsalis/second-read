@@ -1,3 +1,16 @@
+# Second Read 0.3.2 — documentation pathway
+
+The documentation pathway no longer names an outside style guide. It applies the
+project's own documentation style guide when one exists and built-in defaults
+otherwise (US English, sentence-case headings, descriptive link labels, clear
+lists, copyable code blocks, abbreviations spelled out on first use).
+
+A new `references/DOCUMENTATION-ARTIFACTS.md` loads when an edit depends on an
+artifact's structure. It covers the four Diátaxis types, documentation home
+pages, glossaries, contributing guides and pull request templates, and release
+notes. `ESSAYS-AND-EXPLANATIONS.md` gains a section on technical blog posts.
+Editing behavior, the offline editor and the scripts are unchanged.
+
 # Second Read 0.3.1 — portable plugin package
 
 Adds a skills-only portable plugin package with listing metadata and icon for
@@ -9,7 +22,7 @@ behavior is unchanged.
 
 One skill, same optional offline editor, no forced output or UI change.
 
-Changes: leaner `SKILL.md`; unified semantic/reader/restraint decisions; branch-specific PR, journalism, brand, email, ads, SEO, landing pages, documentation and data-storytelling references; Canonical documentation style enforced only for documentation; targeted Obsidian/Notion/Markdown context retrieval with no assumption of connector access; `README.md` with *optional* knowledge-base organization links; a tested read-only Markdown navigator.
+Changes: leaner `SKILL.md`; unified semantic/reader/restraint decisions; branch-specific PR, journalism, brand, email, ads, SEO, landing pages, documentation and data-storytelling references; documentation style conventions enforced only for documentation; targeted Obsidian/Notion/Markdown context retrieval with no assumption of connector access; `README.md` with *optional* knowledge-base organization links; a tested read-only Markdown navigator.
 
 **Evidence limits:** no live-model editorial benchmark is claimed; user-supplied marketing scores/benchmarks are diagnostic proposals, not ground-truth performance guarantees. External standards should be consulted in their current editions; no complete copyrighted style guide is reproduced here.
 

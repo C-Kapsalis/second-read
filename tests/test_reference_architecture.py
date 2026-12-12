@@ -30,12 +30,13 @@ class ArchitectureTests(unittest.TestCase):
                      'LANDING-PAGES','AD-COPY','ANTI-FORMULAIC-PROSE'):
             self.assertIn(name, r)
 
-    def test_canonical_is_doc_only(self):
+    def test_docs_style_is_doc_only(self):
         d=(ROOT/'references/DOCUMENTATION.md').read_text()
-        self.assertIn('https://documentation.ubuntu.com/style-guide/',d)
-        self.assertIn('sole house',d)
-        self.assertIn('Do not use Canonical',d)
-        self.assertNotIn('CANONICAL-DOCS.md',(ROOT/'references/PATHWAYS.md').read_text())
+        self.assertIn('https://diataxis.fr/',d)
+        self.assertIn("project's own documentation style guide",d)
+        self.assertIn('Do not carry these conventions',d)
+        self.assertTrue((ROOT/'references/DOCUMENTATION-ARTIFACTS.md').is_file())
+        self.assertIn('DOCUMENTATION-ARTIFACTS',(ROOT/'references/PATHWAYS.md').read_text())
 
     def test_reader_questions_preserved(self):
         self.assertIn('Questions to yourself after reading this once',SKILL)

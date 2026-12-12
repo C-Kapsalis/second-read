@@ -27,11 +27,20 @@ class ReferenceTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertIn(name, route)
 
-    def test_canonical_is_docs_only(self):
+    def test_docs_style_is_project_first_and_docs_only(self):
         docs = (ROOT / 'references/DOCUMENTATION.md').read_text()
-        self.assertIn('sole house', docs)
+        self.assertIn("project's own documentation style guide", docs)
         self.assertIn('US English', docs)
-        self.assertIn('Do not use Canonical', docs)
+        self.assertIn('Do not carry these conventions', docs)
+        self.assertIn('DOCUMENTATION-ARTIFACTS.md', docs)
+
+    def test_docs_pathway_links_no_outside_house_style(self):
+        allowed = ('https://diataxis.fr/', 'https://www.sphinx-doc.org/')
+        for name in ('DOCUMENTATION.md', 'DOCUMENTATION-ARTIFACTS.md'):
+            text = (ROOT / 'references' / name).read_text()
+            for url in re.findall(r'https?://[^\s)]+', text):
+                with self.subTest(name=name, url=url):
+                    self.assertTrue(url.startswith(allowed), url)
 
     def test_editing_stays_primary(self):
         self.assertIn('Deliver edits, not a diagnosis', SKILL)
@@ -48,7 +57,7 @@ class ReferenceTests(unittest.TestCase):
         self.assertIn('leave', guide.lower())
 
     def test_external_primary_style_guides_linked(self):
-        self.assertIn('https://documentation.ubuntu.com/style-guide/', (ROOT/'references/DOCUMENTATION.md').read_text())
+        self.assertIn('https://diataxis.fr/', (ROOT/'references/DOCUMENTATION.md').read_text())
         self.assertIn('https://reutersagency.com/about/standards-values/', (ROOT/'references/JOURNALISM.md').read_text())
         self.assertIn('https://www.prsa.org/professional-development/prsa-resources/ethics',
                       (ROOT/'references/PR-AND-MEDIA-RELATIONS.md').read_text())

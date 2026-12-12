@@ -14,4 +14,4 @@ Do not say “Second Read achieved X% editorial accuracy” based solely on this
 
 ## Maintaining cases
 
-Pair errors with near-neighbor leave cases. Examples: vague generic marketing language versus effective compressed slogan; unsupported numerical guarantee versus clear metaphor; Canonical project conventions versus unrelated organization; legitimate data visualization need versus two-number comparison; accidental plot inconsistency versus literary suspense. Source quotes are exact excerpts of their `draft` fields. Cases should state author intention or house rules when required to disambiguate an edit.
+Pair errors with near-neighbor leave cases. Examples: vague generic marketing language versus effective compressed slogan; unsupported numerical guarantee versus clear metaphor; a project's own documentation conventions versus an unrelated organization's; legitimate data visualization need versus two-number comparison; accidental plot inconsistency versus literary suspense. Source quotes are exact excerpts of their `draft` fields. Cases should state author intention or house rules when required to disambiguate an edit.

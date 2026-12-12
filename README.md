@@ -48,8 +48,8 @@ Draft:
 
 It picks its checks from what the draft does, not from its length: essays and
 explanations, policy arguments, fiction and narrative, copy and branding, and
-documentation using [Canonical's documentation style](https://documentation.ubuntu.com/style-guide/)
-and [Diátaxis](https://diataxis.fr), plus distinct pathways for public relations,
+documentation organized by [Diátaxis](https://diataxis.fr) that follows your
+project's own style guide (or sensible defaults when it has none), plus distinct pathways for public relations,
 reported journalism, SEO, emails, landing pages and paid textual ads.
 
 

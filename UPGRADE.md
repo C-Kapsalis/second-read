@@ -7,7 +7,7 @@ This release remains one **skill**, not an MCP plugin. It does not change the in
 - Text-as-code project context: scoped Obsidian/Markdown discovery, available Notion connectors, public-site fallback, then one consequential question if needed. No universal vault format is imposed.
 - Read-only `scripts/knowledge_context.py` shortlist; no credentials or vault writes.
 - Distinct PR/media relations and independent journalism pathways.
-- Canonical's official guide is the **only documentation writing style**, and is not applied outside documentation.
+- Documentation follows the project's own documentation style guide when one exists, built-in defaults otherwise, and these conventions are not applied outside documentation.
 - Corrected SEO/ad/email heuristics; marketing framework scores remain internal optional diagnostics, not user-facing scorecards.
 - A compact editorial-judgment layer, separate brand positioning, and anti-formulaic prose checks (no AI-authorship accusation).
 - Author-approved edits remain the outcome; chat self-questions remain alongside their exact original passage.
