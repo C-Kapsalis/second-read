@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101923"/>
+<text x="72" y="82" fill="#f3f5f7" font-family="Arial,sans-serif" font-size="24" letter-spacing="4">QVAC TRANSCRIBEPSY2 · 10 DEC 2026</text>
+<text x="72" y="160" fill="#ffffff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Speech recognition, closer to the device.</text>
+<text x="72" y="207" fill="#aebdca" font-family="Arial,sans-serif" font-size="25">Open weights · GGUF · phones, laptops and workstations</text>
+<g transform="translate(72 280)">
+<rect width="500" height="190" rx="18" fill="#1d3342" stroke="#55c6b0" stroke-width="2"/>
+<text x="30" y="72" fill="#55c6b0" font-family="Arial,sans-serif" font-size="64" font-weight="700">25</text>
+<text x="30" y="124" fill="#ffffff" font-family="Arial,sans-serif" font-size="28">European languages</text>
+<text x="30" y="160" fill="#d3dde5" font-family="Arial,sans-serif" font-size="22">Greek is included.</text>
+</g>
+<g transform="translate(620 280)">
+<rect width="508" height="190" rx="18" fill="#1d3342" stroke="#e9b96e" stroke-width="2"/>
+<text x="30" y="72" fill="#e9b96e" font-family="Arial,sans-serif" font-size="64" font-weight="700">627M</text>
+<text x="30" y="124" fill="#ffffff" font-family="Arial,sans-serif" font-size="28">parameters · 0.6B model</text>
+<text x="30" y="160" fill="#d3dde5" font-family="Arial,sans-serif" font-size="22">Batch transcription, not streaming.</text>
+</g>
+<text x="72" y="558" fill="#ffffff" font-family="Arial,sans-serif" font-size="29" font-weight="700">Apache 2.0 weights for research and educational use.</text>
+<text x="72" y="610" fill="#8fa2b2" font-family="Arial,sans-serif" font-size="18">Benchmark comparisons are vendor-reported; reference date 2 Dec 2026</text>
+</svg>
