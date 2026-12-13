@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101923"/>
+<text x="72" y="82" fill="#f3f5f7" font-family="Arial,sans-serif" font-size="24" letter-spacing="4">MEMORY CONTROL · arXiv:2612.16892</text>
+<text x="72" y="160" fill="#ffffff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Remembering is not enough.</text>
+<text x="72" y="207" fill="#aebdca" font-family="Arial,sans-serif" font-size="25">Can the user control what an agent remembers?</text>
+<g transform="translate(72 280)">
+<rect width="320" height="210" rx="18" fill="#1d3342" stroke="#55c6b0" stroke-width="2"/>
+<text x="26" y="58" fill="#55c6b0" font-family="Arial,sans-serif" font-size="28" font-weight="700">INCOGNITO</text>
+<text x="26" y="115" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Do not store</text>
+<text x="26" y="154" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">new information.</text>
+</g>
+<g transform="translate(440 280)">
+<rect width="320" height="210" rx="18" fill="#1d3342" stroke="#e9b96e" stroke-width="2"/>
+<text x="26" y="58" fill="#e9b96e" font-family="Arial,sans-serif" font-size="28" font-weight="700">FORGET</text>
+<text x="26" y="115" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Remove stored</text>
+<text x="26" y="154" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">information.</text>
+</g>
+<g transform="translate(808 280)">
+<rect width="320" height="210" rx="18" fill="#1d3342" stroke="#8eb7ee" stroke-width="2"/>
+<text x="26" y="58" fill="#8eb7ee" font-family="Arial,sans-serif" font-size="28" font-weight="700">WITHHOLD</text>
+<text x="26" y="115" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">Temporarily ignore</text>
+<text x="26" y="154" fill="#d3dde5" font-family="Arial,sans-serif" font-size="21">stored information.</text>
+</g>
+<text x="72" y="558" fill="#ffffff" font-family="Arial,sans-serif" font-size="29" font-weight="700">The authors found no tested system reliably followed all three.</text>
+<text x="72" y="610" fill="#8fa2b2" font-family="Arial,sans-serif" font-size="18">Preprint benchmark · ChatGPT and Claude included in the study</text>
+</svg>
