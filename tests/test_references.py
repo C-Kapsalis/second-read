@@ -42,6 +42,14 @@ class ReferenceTests(unittest.TestCase):
                 with self.subTest(name=name, url=url):
                     self.assertTrue(url.startswith(allowed), url)
 
+    def test_docs_admonition_scale(self):
+        docs = (ROOT / 'references/DOCUMENTATION.md').read_text()
+        for name in ('note', 'important', 'caution', 'warning', 'danger', 'error'):
+            with self.subTest(name=name):
+                self.assertIn(f'| `{name}` |', docs)
+        self.assertIn('Never use `tip` or `hint`', docs)
+        self.assertIn('before the step it governs', docs)
+
     def test_editing_stays_primary(self):
         self.assertIn('Deliver edits, not a diagnosis', SKILL)
         self.assertIn('not approved edits', SKILL)

@@ -1,3 +1,13 @@
+# Second Read 0.3.3 — admonitions
+
+The documentation pathway gains a scale for choosing admonitions, by what happens
+to a reader who ignores one: `note`, `important`, `caution`, `warning`, `danger`
+and `error`. `tip` and `hint` are never used. An admonition goes before the step
+it governs. The project's own documentation style guide still wins where it
+defines admonitions differently. Two paired decisions show an admonition that is
+too weak and one that is too strong. Editing behavior, the offline editor and the
+scripts are unchanged.
+
 # Second Read 0.3.2 — documentation pathway
 
 The documentation pathway no longer names an outside style guide. It applies the
