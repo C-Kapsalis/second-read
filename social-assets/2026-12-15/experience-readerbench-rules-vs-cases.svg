@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">ExperienceReaderBench: explicit rules versus examples</title><desc id="d">GPT-5.2 solved 78.9 percent of paired synthetic team cases with explicit rules and 34.6 percent when it had to infer rules from examples.</desc>
+<rect width="1200" height="675" fill="#111923"/>
+<text x="72" y="90" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Retrieval is not the same as rule inference.</text>
+<text x="72" y="145" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="24">ExperienceReaderBench · GPT-5.2 · paired synthetic team cases</text>
+<text x="72" y="245" fill="#A9D7E8" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">EXPLICIT RULE PROVIDED</text>
+<rect x="72" y="275" width="880" height="72" rx="12" fill="#263B47"/>
+<rect x="72" y="275" width="694" height="72" rx="12" fill="#5B9AB0"/>
+<text x="990" y="326" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">78.9%</text>
+<text x="72" y="420" fill="#E8C987" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">RULE MUST BE INFERRED FROM CASES</text>
+<rect x="72" y="450" width="880" height="72" rx="12" fill="#3B3328"/>
+<rect x="72" y="450" width="304" height="72" rx="12" fill="#C18D49"/>
+<text x="990" y="501" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">34.6%</text>
+<text x="72" y="585" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="21">384 paired situations · 128 fictional teams · preprint</text>
+<text x="1128" y="635" text-anchor="end" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="18">EXPERIENCEREADERBENCH · arXiv:2612.16090</text>
+</svg>
