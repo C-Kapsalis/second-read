@@ -9,6 +9,23 @@ Load for every documentation artifact: README, documentation home page, quicksta
 
 Do not import an unrelated organization's house style into a project that has its own. Terminology the project defines (a terminology table, a glossary, a product's own capitalization) beats a general preference.
 
+## Admonitions
+
+Choose an admonition by what happens to a reader who ignores it, not by how much the writer wants it seen. Unless the project's own documentation style guide defines admonitions differently, use this scale:
+
+| Directive | Use it for |
+|---|---|
+| `note` | Something the reader should notice. Nothing breaks if they skip it, but they might get confused, miss a requirement or do extra work. |
+| `important` | Something the reader must know or do, because their success depends on it. |
+| `caution` | A risk: if the reader isn't careful, something could go wrong. Ignoring it has real consequences, and they can recover. |
+| `warning` | A serious consequence the reader can still recover from. |
+| `danger` | Harm that can't be undone. |
+| `error` | A failure mode the reader may run into. |
+
+Never use `tip` or `hint`. Fold their content into the text, or make it a `note` if the reader should notice it.
+
+Place an admonition before the step it governs. A reader who has already run the command can't act on it.
+
 ## Classify the page by what the reader is doing
 
 The [Diátaxis](https://diataxis.fr/) distinction classifies content by the reader's need, not by its technical subject:
@@ -46,8 +63,13 @@ Search the available docs and source first. For commands, flags, outputs, UI lab
 
 **Leave, tour tutorial:** a tutorial walks through several unconnected features with no single end product. If each activity stands alone and they grow in complexity, it is a tour, not a broken tutorial.
 
+**Edit, admonition too weak:** "The model name must be `kubeflow`." sits in a `note` after the `juju add-model` command. The deployment depends on that name, so make it `important`, and move it above the command so the reader sees it before acting.
+
+**Edit, admonition too strong:** a `warning` says that an optional flag prints more output. Nothing goes wrong if the reader ignores it, so make it a `note`, or plain text.
+
 **Edit, glossary drift:** a how-to defines "instance" in a paragraph, differently from the glossary. Replace the paragraph with a link to the glossary entry, and raise the conflict if the two definitions disagree on facts.
 
 ## Sources
 
 - Diátaxis: https://diataxis.fr/
+- Sphinx directives, including admonitions: https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html
