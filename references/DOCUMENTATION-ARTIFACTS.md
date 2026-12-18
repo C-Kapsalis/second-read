@@ -10,7 +10,7 @@ Use these as checks against the draft in front of you. Flag a missing element on
 - Says at the start what the learner will achieve, and lists prerequisites there, so nobody fails halfway through.
 - Follows one path. Alternatives, options and configurations belong in how-to guides.
 - Uses small steps, keeps explanation to what the learner needs now, and links the rest.
-- Uses a setup the reader can reproduce, such as a local VM or a mock service in place of an unknown one.
+- Uses a setup the reader can reproduce, such as a local VM or a mock service in place of an unknown one. If the tutorial installs software on the reader's own machine, it says so before the first install step, and its tear-down doesn't remove what was there before.
 - Lets the reader see the expected result at each step, so they know they are on track. When a state looks like a failure but is expected, the tutorial says so.
 - Ends with a tear-down section: the quick way to delete the environment and the manual way to clean up what the tutorial created.
 - Ends with a recap of what the learner did, then next steps organized by the questions readers are likely to have next ("How do I…?", "How do I debug?", "Where do I get help?", "What is…?"), each pointing to a page.
@@ -22,7 +22,8 @@ Use these as checks against the draft in front of you. Flag a missing element on
 - Names any alternative methods at the start and says when to choose each.
 - Writes each step as goal, then imperative action, then the exact command ("To register, run: …").
 - Handles subcases explicitly ("If your project has …:").
-- Says how to confirm success.
+- Says how to confirm success where the result isn't visible by itself. A missing final check alone is not a defect in a how-to guide: its reader has a goal and knows what done looks like. A check is a defect when it comes before the thing it checks can be ready, when it shows no success state to compare with, or when it is missing in the middle of a procedure whose next step depends on it.
+- May use placeholders such as `<your-region>` without explaining them. Readers of how-to guides and reference pages know what a placeholder is. A placeholder needs a sentence only when its name doesn't say what goes there.
 - A troubleshooting guide can drop the fixed path: it starts with gathering information, offers specific actions, and leaves the choice to the reader without assuming what went wrong.
 
 **Reference.** Facts for lookup, not for reading end to end.
@@ -30,6 +31,8 @@ Use these as checks against the draft in front of you. Flag a missing element on
 - Groups entries to mirror the product's architecture or the interface where the user meets them (commands, files, configuration keys, API endpoints). Orders items alphabetically within a group, so readers can scan.
 - Uses one term and one format for each thing throughout.
 - Prefers compact tables: name, type, default, allowed values. Shows related facts side by side, such as each supported version next to the versions it works with.
+- A page made of many sections with the same skeleton (one per component, each with the same sentence and a value that differs) is a table written out long. State the pattern once, then give one row per item. The table also shows the rows that break the pattern, which the sections hide.
+- Names each item the way the product's own interface prints it, so a reader can search the page for what they see on screen.
 - Links each option to a how-to guide or example where one exists.
 - Generated reference (API docs from code) stays faithful to the code. Edit the prose around it, never the names.
 
@@ -56,9 +59,10 @@ What belongs in "In this documentation" is a decision for engineering and produc
 ## Glossaries
 
 - One glossary for the documentation set, under Reference. Definitions elsewhere link to it and are not repeated.
+- An entry earns its place if it is the product's own term, or a term the set's stated readers may not know. Don't define what every reader of these pages arrives knowing, such as common units and the names of the field's basic tools. Check the list against who the docs say they are for.
 - Each entry is a short, factual definition. Longer conceptual material belongs in an explanation, which the entry can link.
 - Entries are sorted alphabetically (in Sphinx, the `:sorted:` option of the `glossary` directive).
-- Other pages link terms to their entry rather than to the glossary page (in Sphinx, `` :term:`Host` `` or `` :term:`physical machine <Host>` `` for different link text).
+- Other pages link terms to their entry rather than to the glossary page (in Sphinx, `` :term:`Host` `` or `` :term:`physical machine <Host>` `` for different link text). Link a term where the reader first meets it on a page, not at every occurrence.
 - Tutorials and how-to guides introduce an unfamiliar term where the reader first meets it and link the entry.
 - The glossary complements the CLI, API and configuration reference; it does not replace them.
 

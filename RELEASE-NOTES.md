@@ -1,3 +1,33 @@
+# Second Read 0.3.4 — admonitions in context, code blocks, links
+
+The documentation pathway gains rules that came out of review comments on
+documentation changes.
+
+Admonitions are now judged with what stands around them: two boxes in a row about
+the same thing become one, a box that tells the reader to do something becomes a
+step, the same kind of statement gets the same level on every page, and `caution`
+is told apart from `warning` by what it costs to recover. When nobody knows what
+happens to a reader who ignores a box, the level waits for an answer. The scale
+covers tutorials, how-to guides, reference and explanation pages, and leaves
+release notes to the project's own habit.
+
+New sections cover code blocks (commands and output in separate blocks, output
+as plain text with no copy button, long commands broken so that all of them
+show) and links (link text that names the page it opens, the upstream project
+before a vendor, redirects, and outside issues given as the reason for a step).
+Headings carry no inline code.
+
+In the per-artifact checks: a how-to guide is no longer marked down for lacking
+a final check, only for a check that comes too early, shows no success state or
+is missing mid-procedure. Placeholders in how-to guides and reference pages are
+left alone. A reference page made of many same-shaped sections becomes a table.
+A glossary holds the product's terms and the ones its readers may not know, and
+a term is linked at first use on a page. A tutorial that installs on the reader's
+own machine says so, and its tear-down leaves what was there before.
+
+Six paired decisions were added. Editing behavior, the offline editor and the
+scripts are unchanged.
+
 # Second Read 0.3.3 — admonitions
 
 The documentation pathway gains a scale for choosing admonitions, by what happens
