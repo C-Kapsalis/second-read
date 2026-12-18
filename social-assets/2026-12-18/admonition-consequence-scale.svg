@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101827"/>
+<rect x="54" y="52" width="1092" height="571" rx="28" fill="#172337" stroke="#52647d" stroke-width="2"/>
+<text x="92" y="122" fill="#9fb4ce" font-family="Arial,sans-serif" font-size="22" letter-spacing="3">FIELD NOTE · 18 DEC 2026</text>
+<text x="92" y="205" fill="#f3f5f8" font-family="Arial,sans-serif" font-size="48" font-weight="700">Choose the warning by consequence.</text>
+<text x="92" y="253" fill="#b9c9dc" font-family="Arial,sans-serif" font-size="25">A documentation decision should change what a reader does.</text>
+
+<g font-family="Arial,sans-serif" font-size="23">
+<rect x="92" y="340" width="158" height="94" rx="12" fill="#344b63"/><text x="171" y="396" text-anchor="middle" fill="#fff">note</text><rect x="266" y="340" width="158" height="94" rx="12" fill="#315b68"/><text x="345" y="396" text-anchor="middle" fill="#fff">important</text><rect x="440" y="340" width="158" height="94" rx="12" fill="#8a6c39"/><text x="519" y="396" text-anchor="middle" fill="#fff">caution</text><rect x="614" y="340" width="158" height="94" rx="12" fill="#9a583b"/><text x="693" y="396" text-anchor="middle" fill="#fff">warning</text><rect x="788" y="340" width="158" height="94" rx="12" fill="#983d42"/><text x="867" y="396" text-anchor="middle" fill="#fff">danger</text><rect x="962" y="340" width="158" height="94" rx="12" fill="#68445e"/><text x="1041" y="396" text-anchor="middle" fill="#fff">error</text>
+<path d="M92 468H1108" stroke="#9fb4ce" stroke-width="3"/><text x="92" y="515" fill="#e7edf5">Place the admonition before the step it governs.</text>
+</g>
+<text x="92" y="580" fill="#8fa3bd" font-family="Arial,sans-serif" font-size="18">Independent technical reporting · Source and scope matter</text>
+</svg>
