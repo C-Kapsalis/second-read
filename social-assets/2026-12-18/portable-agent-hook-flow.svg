@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#101827"/>
+<rect x="54" y="52" width="1092" height="571" rx="28" fill="#172337" stroke="#52647d" stroke-width="2"/>
+<text x="92" y="122" fill="#9fb4ce" font-family="Arial,sans-serif" font-size="22" letter-spacing="3">FIELD NOTE · 18 DEC 2026</text>
+<text x="92" y="205" fill="#f3f5f8" font-family="Arial,sans-serif" font-size="48" font-weight="700">One hook. Different agent clients.</text>
+<text x="92" y="253" fill="#b9c9dc" font-family="Arial,sans-serif" font-size="25">Agent Plugins 1.1 · portable tool profiles</text>
+
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="100" y="335" width="245" height="104" rx="14" fill="#243a56"/><text x="222" y="395" fill="#fff" font-size="26">Agent client</text>
+<rect x="475" y="335" width="245" height="104" rx="14" fill="#28594f"/><text x="597" y="395" fill="#fff" font-size="26">Portable profile</text>
+<rect x="850" y="335" width="245" height="104" rx="14" fill="#5b4933"/><text x="972" y="395" fill="#fff" font-size="26">Hook handler</text>
+<path d="M345 387H475M720 387H850" stroke="#73c5b5" stroke-width="5"/><path d="M463 375L475 387L463 399M838 375L850 387L838 399" stroke="#73c5b5" stroke-width="4" fill="none"/>
+<text x="600" y="500" fill="#e7edf5" font-size="23">Normalize tool operations → run checks → return context</text>
+</g>
+<text x="92" y="580" fill="#8fa3bd" font-family="Arial,sans-serif" font-size="18">Independent technical reporting · Source and scope matter</text>
+</svg>
